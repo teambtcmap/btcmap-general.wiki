@@ -6,8 +6,8 @@ A place containing more technical content about the BTC Map project.
 
 * [Data](https://github.com/teambtcmap/btcmap-data/wiki)
 * [API](https://github.com/teambtcmap/btcmap-api/wiki)
-* [Open Location Tickets](https://github.com/teambtcmap/btcmap-data/issues)
-* [Open Community Tickets](https://github.com/teambtcmap/btcmap-data/issues)
+* [Open Location Tickets](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+label%3Alocation-submission)
+* [Open Community Tickets](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-submission+)
 
 ## Repos
 
