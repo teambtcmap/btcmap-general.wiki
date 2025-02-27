@@ -10,8 +10,9 @@ This wiki contains more detailed content related to tagging merchants, on-boardi
 
 ## APIs
 
-* [REST API](rest-api.md)
-* [RPC API](rpc-api.md)
+* [API Overview](api-overview.md)
+  * [REST API](rest-api.md)
+  * [RPC API](rpc-api.md)
 
 ## Other Useful Shortcuts:
 
