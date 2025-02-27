@@ -1,11 +1,20 @@
 # Welcome to the BTC Map Wiki
 
-A place containing more technical content about the BTC Map project.
+Our website is at [btcmap.org](https://btcmap.org/).
 
-## Useful Shortcuts:
+This wiki contains more detailed content related to tagging merchants, on-boarding merchants and using our APIs.
 
-* [Data](https://github.com/teambtcmap/btcmap-data/wiki)
-* [API](https://github.com/teambtcmap/btcmap-api/wiki)
+## Tagging
+
+* [Tagging Merchants](tagging-merchants.md)
+
+## APIs
+
+* [REST API](rest-api.md)
+* [RPC API### ## # ](rpc-api.md)
+
+## Other Useful Shortcuts:
+
 * [Open Location Tickets](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+label%3Alocation-submission)
 * [Open Community Tickets](https://github.com/teambtcmap/btcmap-data/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-submission+)
 
@@ -17,6 +26,7 @@ A place containing more technical content about the BTC Map project.
 | [btcmap.org](https://github.com/teambtcmap/btcmap.org) | Web App (PWA) |
 | [btcmap-android](https://github.com/teambtcmap/btcmap-android) | Android App |
 | [btcmap-ios](https://github.com/teambtcmap/btcmap-ios) | iOS App |
+| [btcmap-data](https://github.com/teambtcmap/btcmap-data) | Data Analytics |
 | [btcmap-data](https://github.com/teambtcmap/btcmap-data) | Tickets/Issues for location and community data. |
 
 
