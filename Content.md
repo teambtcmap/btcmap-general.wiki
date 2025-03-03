@@ -1,15 +1,15 @@
-## Art 🎨
+# Art 🎨
 
 - [BTC Map painting on a merchant shop in South Africa ❤️](https://twitter.com/BitcoinEkasi/status/1654910073506869250?s=20)
 
-## Podcasts 🎙️
+# Podcasts 🎙️
 
 - [Stephan Livera - ep. 420](https://stephanlivera.com/episode/420/)
 - [Accept Bitcoin? Put Yourself on the Map with BTCMap! - Nathan Day](https://fountain.fm/episode/13678103262)
 - [Bitcoin Review Podcast BR035 - OpenSats, Nunchuk, BTC Map, BRC-20 Mania + MORE ft. Sjors, Nicholas Gregory & Daniel Prince](https://bitcoin.review/podcast/episode-35/) (BTC Map content starts at 0:30:00)
 - [Bitcoin Berlin 1 Year Anniversary POD-A-THON](https://www.youtube.com/live/KnYTDtEilWE?t=15821s)
 
-## Presentations 🧍
+# Presentations 🧍
 
 - [Leo Weese of Lightning Labs @ Vancouver Bitcoiners meetup](https://youtu.be/5MD_gn1Q8og)
 - [BTCMap.org - secondl1ght - Adopting Bitcoin Day 2 - Solutions Stage](https://youtu.be/BzdKSgT17pQ)
@@ -21,7 +21,7 @@
 - [Nathan Day - Adopting Bitcoin Arnhem 2024](https://www.youtube.com/live/-GTw6k1IkC0?t=4255s)
 - [Nathan Day - BTC Prague 2024](https://www.youtube.com/watch?v=8J20WO80aPo)
 
-## Videos 📹
+# Videos 📹
 
 - [How to create an entry on OpenStreetMap - Nathan Day](https://rumble.com/v1ldybp-how-to-create-an-entry-on-openstreetmap..html)
 - [Overview of BTC Map and OpenStreetMap in Spanish 🇪🇸 - Cripto Panas](https://www.youtube.com/watch?v=oD6plqA64Rw)
@@ -39,7 +39,7 @@
   - [The end goal of BTC Map is DEATH](https://twitter.com/Blockstream/status/1788131934134272183)
   - [Opensource software, opensource data](https://twitter.com/Blockstream/status/1787746232217358379)
 
-## Blogs / Articles 🖋️
+# Blogs / Articles 🖋️
 
 - [Web developers are lightning app developers - Alby](https://blog.getalby.com/web-developers-are-lightning-app-developers/)
 - [Lightning Network Empowers Bitcoin To Become The Currency Of The Future - Forbes](https://www.forbes.com/sites/rogerhuang/2022/12/23/lightning-network-empowers-bitcoin-to-become-the-currency-of-the-future/?sh=4090bc55141d)
@@ -49,7 +49,7 @@
 - [The Adoption Dilemma - CARL ₿ MENGER](https://carlbmenger.substack.com/p/the-adoption-dilemma)
 - [In-person businesses accepting bitcoin nearly tripled in 2023 - The Block](https://www.theblock.co/post/270789/in-person-businesses-accepting-bitcoin-nearly-tripled-in-2023)
 
-## Songs 🎶
+# Songs 🎶
 
 - [Bitcoin Landslide - CARLA⚡️](https://twitter.com/thecryptoc0up1e/status/1613675892215250944?s=20)
 - [Lemonade - Man Like Kweks](https://www.wavlake.com/track/6bd0bb3b-c59d-4224-bc98-e97f9c5edb29)
