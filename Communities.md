@@ -8,7 +8,7 @@ Each community gets their own page to track progress on BTC Map. You will receiv
 
 Bitcoin mapping communities maintain their local datasets and strive to have the most accurate information. Take ownership of your local data and help drive adoption. Bitcoin communities are the spark that ignites the movement. Join your friends and have fun!
 
-## Community Responsibilities 🧡
+# Community Responsibilities 🧡
 
 - Help to onboard new users to bitcoin.
 
@@ -16,7 +16,7 @@ Bitcoin mapping communities maintain their local datasets and strive to have the
 
 - Help [onboard](onboarding-merchants.html) new merchants to bitcoin and [add them](tagging-instructions.html) to the map.
 
-## Community Icon Specs
+# Community Icon Specs
 
 - Preferred format is `svg` but `webp`, `png` or `jpg` will also be accepted.
 - The image should be square.
