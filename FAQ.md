@@ -1,4 +1,4 @@
-## How do I add a Pay Button?
+# How do I add a Pay Button?
 
 Please contact [hello@btcmap.org](mailto:hello@btcmap.org) with your request.
 
