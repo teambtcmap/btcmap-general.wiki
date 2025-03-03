@@ -1,5 +1,3 @@
-# Creating GeoJSON Areas
-
 The BTC Map API uses [Areas](../api/areas.html) to calculate stats for Communities and Countries.
 
 Originally, these areas were simple rectangles but we have now moved to polygons using the [GeoJSON](https://geojson.org/) format. This provides much more accurate data.
