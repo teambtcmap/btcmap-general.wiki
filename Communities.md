@@ -1,5 +1,3 @@
-# Communities
-
 BTC Map Communities are areas on the map, but they are also much more!
 
 They are hubs of activity that connect local bitcoiners with each other and with local merchants. They provide focus for a community to help onboard new people and businesses to bitcoin.
