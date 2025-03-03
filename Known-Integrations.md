@@ -8,6 +8,7 @@
 
 ### Projects
 
+- [Alby Go](https://albygo.com/)
 - [Coinos](https://coinos.io/)
 - [Wallet of Satoshi](https://www.walletofsatoshi.com/)
 - [Pouch](https://pouch.ph/)
