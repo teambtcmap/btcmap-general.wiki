@@ -1,6 +1,4 @@
-# Onboarding Merchants
-
-**A collection of resources to help onboard new merchants with accepting bitcoin as payment. 🤝**
+# General Resources
 
 - [BTC Map Stickers!](https://github.com/teambtcmap/btcmap-general/tree/main/design/stickers)
 - [Bitcoin for Local Business](https://bitcoinforlocalbusiness.com/)
@@ -18,7 +16,7 @@
 - Ask your server if they would like their tip (maybe double it!) in bitcoin and have them download a simple custodial wallet like [Wallet of Satoshi](https://www.walletofsatoshi.com/) to get started; non-custodial can wait.
 - If you are speaking to the manager, don't necessarily try to Orange Pill them on day 1. Talk about bringing in more customers with very little effort.
 
-**Payment Providers**
+# Payment Providers
 
 There are a number of merchant solutions to help vendors take payment in bitcoin and optionally convert to local fiat:
 
