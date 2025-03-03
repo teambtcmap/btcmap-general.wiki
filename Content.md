@@ -1,5 +1,3 @@
-# Content
-
 ## Art 🎨
 
 - [BTC Map painting on a merchant shop in South Africa ❤️](https://twitter.com/BitcoinEkasi/status/1654910073506869250?s=20)
