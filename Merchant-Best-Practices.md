@@ -1,16 +1,14 @@
-# Merchant Best Practices
-
 Here are a few tips and tricks which will help you boost your bitcoin sales.
 
-## Get a "Bitcoin Accepted" Sticker
+# Get a "Bitcoin Accepted" Sticker
 
 Unfortunately, many bitcoiners don't know about BTC Map, and some of them may be your frequent customers. Putting a "Bitcoin Accepted" sticker at your entrance is a good way to target the "offline" audience.
 
-![image](../images/best-practices-1.png)
+![image](https://github.com/teambtcmap/btcmap-general/tree/main/wiki-images/best-practices-1.png)
 
 Going all in is fun, but if it's not your cup of tea, a modest sticker wont hurt:
 
-![image](../images/best-practices-2.png)
+![image](.[./images](https://github.com/teambtcmap/btcmap-general/tree/main/wiki-images/best-practices-2.png)
 
 ## Mention Bitcoin Acceptance on Your Website or Socials
 
@@ -20,7 +18,7 @@ Make sure your online visitors get the same treatment as the offline ones. Peopl
 
 Everyone likes discounts, and bitcoiners are no exception. Offering a little discount may also help you convert a few locals, and it's always a good idea to expand our movement, which is critical for its success.
 
-![image](../images/best-practices-3.png)
+![image](.[./images](https://github.com/teambtcmap/btcmap-general/tree/main/wiki-images/best-practices-3.png)
 
 ## Train Your Staff
 
@@ -28,4 +26,4 @@ Don't forget to notify your staff that you started accepting bitcoins. Many merc
 
 ## Check Your Records at Least Once a Year
 
-If you followed the rest of the tips, you probably won't need to update your business details by yourself, it will be done automatically by your happy customers. You can always see the "last checked date" of your place on BTC Map. Make sure that date is no more than one year old. [Here is a guide](./outdated.md) on keeping your listing up-to-date.
+If you followed the rest of the tips, you probably won't need to update your business details by yourself, it will be done automatically by your happy customers. You can always see the "last checked date" of your place on BTC Map. Make sure that date is no more than one year old. [Here is a guide](Outdated) on keeping your listing up-to-date.
