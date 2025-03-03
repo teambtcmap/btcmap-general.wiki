@@ -6,7 +6,7 @@ This wiki contains more detailed content related to tagging merchants, on-boardi
 
 ## Tagging
 
-* [Tagging Merchants](tagging-merchants.md)
+* [Tagging Merchants](Tagging-Merchants)
 
 ## APIs
 
