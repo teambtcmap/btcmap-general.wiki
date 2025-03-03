@@ -10,9 +10,9 @@ This wiki contains more detailed content related to tagging merchants, on-boardi
 
 ## APIs
 
-* [API Overview](api-overview.md)
-  * [REST API](rest-api.md)
-  * [RPC API](rpc-api.md)
+* [API Overview](API-Overview)
+  * [REST API](https://github.com/teambtcmap/btcmap-api/blob/master/docs/rest-api/README.md)
+  * [RPC API](https://github.com/teambtcmap/btcmap-api/blob/master/docs/rpc-api/README.md)
 
 ## Other Useful Shortcuts:
 
