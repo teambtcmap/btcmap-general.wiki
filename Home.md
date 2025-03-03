@@ -1,6 +1,6 @@
 # Welcome to the BTC Map Wiki
 
-Our website is at [btcmap.org](https://btcmap.org/).
+Our main website is at [btcmap.org](https://btcmap.org/).
 
 This wiki contains more detailed content related to tagging merchants, on-boarding merchants and using our APIs.
 
