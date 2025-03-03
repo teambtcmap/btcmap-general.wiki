@@ -8,7 +8,7 @@ Unfortunately, many bitcoiners don't know about BTC Map, and some of them may be
 
 Going all in is fun, but if it's not your cup of tea, a modest sticker wont hurt:
 
-![](https://github.com/teambtcmap/btcmap-general/tree/main/wiki-images/best-practices-2.png)
+![](https://github.com/teambtcmap/btcmap-general/blob/main/wiki-images/best-practices-2.png)
 
 ## Mention Bitcoin Acceptance on Your Website or Socials
 
@@ -18,7 +18,7 @@ Make sure your online visitors get the same treatment as the offline ones. Peopl
 
 Everyone likes discounts, and bitcoiners are no exception. Offering a little discount may also help you convert a few locals, and it's always a good idea to expand our movement, which is critical for its success.
 
-![](https://github.com/teambtcmap/btcmap-general/tree/main/wiki-images/best-practices-3.png)
+![](https://github.com/teambtcmap/btcmap-general/blob/main/wiki-images/best-practices-3.png)
 
 ## Train Your Staff
 
