@@ -1,12 +1,10 @@
-# Resources
+# Tools 🔨
 
-## Tools 🔨
-
-### Query and export data from OSM
+## Query and export data from OSM
 
 [Overpass Turbo](https://overpass-turbo.eu/)
 
-## OpenStreetMap Resources 📚
+## General
 
 [Abuse](https://wiki.openstreetmap.org/wiki/Abuse)
 
@@ -40,10 +38,10 @@
 
 [Verifiability](https://wiki.openstreetmap.org/wiki/Verifiability)
 
-### Wiki
+## Wiki
 
 [https://wiki.openstreetmap.org/wiki/Main_Page](https://wiki.openstreetmap.org/wiki/Main_Page)
 
-### Community Forum
+## Community Forum
 
 [https://community.openstreetmap.org/](https://community.openstreetmap.org/)
