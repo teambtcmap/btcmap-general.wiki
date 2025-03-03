@@ -1,5 +1,3 @@
-# Embedding
-
 If you would like to embed the web map on your own website, simply add the following code to your HTML:
 
 ```html
