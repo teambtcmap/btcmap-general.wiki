@@ -1,6 +1,4 @@
-# Map Legend
-
-## Payment methods ₿
+# Payment methods ₿
 
 |        Method         |          Accepted           |          Not accepted          |               Unknown               |
 | :-------------------: | :-------------------------: | :----------------------------: | :---------------------------------: |
@@ -10,7 +8,7 @@
 
 For more information on how these tags work you can check out our [Tagging Instructions](Tagging-Merchants#required-tags).
 
-## Verified
+# Verified
 
 ![image](https://github.com/teambtcmap/btcmap-general/blob/main/wiki-images/verified.png)
 
